@@ -1,0 +1,10 @@
+{
+  "name": "@wayup-barbz/campus-fee-package",
+  "version": "0.1.0",
+  "main": "index.js",
+  "files": ["index.js"],
+  "respository": {
+    "type": "git",
+    "url": "https://github.com/wayup-barbz/campus-fee-package.git"
+  }
+}
